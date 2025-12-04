@@ -17,11 +17,15 @@ console.log("App lista");
 // Conectar el botón con la función
 document.addEventListener('DOMContentLoaded', function() {
     const btnAgregar = document.getElementById('btnAgregar');
-    let contador = 1;
+    const inputTexto = document.getElementById('inputTexto');
 
     btnAgregar.addEventListener('click', function() {
-        agregarItem(`Item ${contador}`);
-        contador++;
+        const texto = inputTexto.value.trim();
+        if (texto) {
+            agregarItem(texto);
+            inputTexto.value = '';
+            inputTexto.focus();
+        }
     });
 });
 
