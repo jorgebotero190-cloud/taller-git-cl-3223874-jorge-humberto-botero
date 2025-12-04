@@ -1,0 +1,14 @@
+{
+  "name": "taller-git-ci-sena",
+  "version": "1.0.0",
+  "description": "Taller integrador Git y GitHub - SENA",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "node tests/suma.test.js",
+    "format": "prettier --write \"src/**/*.{js,html}\"",
+    "format:check": "prettier --check \"src/**/*.{js,html}\""
+  },
+  "keywords": ["git", "ci", "sena"],
+  "author": "Jorge Humberto Botero",
+  "license": "ISC"
+}
